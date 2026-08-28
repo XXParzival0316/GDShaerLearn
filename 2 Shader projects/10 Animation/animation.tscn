@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://ue2nqlggapgc"]
+
+[ext_resource type="Shader" uid="uid://c3pqhpi6oivr" path="res://2 Shader projects/10 Animation/animation.gdshader" id="1_qth1f"]
+[ext_resource type="Texture2D" uid="uid://dhc0le8it0hi1" path="res://2 Shader projects/10 Animation/attack.png" id="2_r0jkt"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_55el0"]
+shader = ExtResource("1_qth1f")
+shader_parameter/frames = 4
+shader_parameter/current_frame = 0
+shader_parameter/speed = 6.0
+
+[node name="Animation" type="Control" unique_id=1790447636]
+clip_children = 1
+custom_minimum_size = Vector2(96, 96)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 96.0
+offset_bottom = 96.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2065334837]
+material = SubResource("ShaderMaterial_55el0")
+layout_mode = 0
+offset_right = 384.0
+offset_bottom = 96.0
+texture = ExtResource("2_r0jkt")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=725101163]
