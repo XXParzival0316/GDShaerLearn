@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bfxhgjls31v1o"]
+
+[ext_resource type="Texture2D" uid="uid://cdyvecy3j6pjh" path="res://icon.svg" id="1_ewj6t"]
+[ext_resource type="Shader" uid="uid://r2iimtjdcecw" path="res://2 Shader projects/11 Transition/transition.gdshader" id="1_h4gep"]
+[ext_resource type="Script" uid="uid://cu3hn0p43lp8k" path="res://2 Shader projects/11 Transition/transition.gd" id="1_udllo"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_udllo"]
+shader = ExtResource("1_h4gep")
+shader_parameter/size = 0.2430000115425
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h4gep"]
+shader = ExtResource("1_h4gep")
+shader_parameter/size = 0.158000007505
+
+[node name="Transition" type="Node2D" unique_id=1711078749]
+script = ExtResource("1_udllo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2136568561]
+material = SubResource("ShaderMaterial_udllo")
+position = Vector2(960, 540)
+scale = Vector2(2, 2)
+texture = ExtResource("1_ewj6t")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=347573978]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1224082881]
+material = SubResource("ShaderMaterial_h4gep")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)

@@ -13,4 +13,3 @@ void fragment() {
 	float luminance = dot(COLOR.rgb,gray_weights);
 	COLOR.rgb = mix(vec3(luminance),COLOR.rgb,vibrance * 2.0);
 }
-
